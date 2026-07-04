@@ -19,19 +19,19 @@ $user_data = $result ? $result->fetch_assoc() : null;
                 <input type="hidden" name="id" value="<?php echo $id; ?>">
                 <div class="mb-3">
                     <label for="username" class="form-label">Username</label>
-                    <input value="<?php echo htmlspecialchars($user_data['username']); ?>" type="text" class="form-control" id="username" name="username" required>
+                    <input value="<?php echo htmlspecialchars($user_data['Username'] ?? ''); ?>" type="text" class="form-control" id="username" name="username" required>
                 </div>
                 <div class="mb-3">
                     <label for="email" class="form-label">Email</label>
-                    <input value="<?php echo htmlspecialchars($user_data['email']); ?>" type="email" class="form-control" id="email" name="email" required>
+                    <input value="<?php echo htmlspecialchars($user_data['Email'] ?? ''); ?>" type="email" class="form-control" id="email" name="email" required>
                 </div>
                 <div class="mb-3">
                     <label for="asal" class="form-label">Asal</label>
-                    <input value="<?php echo htmlspecialchars($user_data['asal']); ?>" type="text" class="form-control" id="asal" name="asal" required>
+                    <input value="<?php echo htmlspecialchars($user_data['Asal'] ?? ''); ?>" type="text" class="form-control" id="asal" name="asal" required>
                 </div>
                 <div class="mb-3">
                     <label for="password" class="form-label">Password</label>
-                    <input value="<?php echo htmlspecialchars($user_data['password']); ?>" type="password" class="form-control" id="password" name="password" required>
+                    <input value="<?php echo htmlspecialchars($user_data['Password'] ?? ''); ?>" type="password" class="form-control" id="password" name="password" required>
                 </div>
                 <button type="submit" class="btn btn-primary">Edit User</button>
             </form>

@@ -39,10 +39,10 @@ if ($result && $result->num_rows > 0) {
               foreach ($daftar_users as $user) {
                 ?>
                 <tr> 
-                  <td><?= $user['id'] ?></td>
-                  <td><?= $user['username'] ?></td>
-                  <td><?= $user['email'] ?></td>
-                  <td><?= $user['asal'] ?></td>
+                  <td><?= htmlspecialchars($user['id'] ?? '') ?></td>
+                  <td><?= htmlspecialchars($user['Username'] ?? '') ?></td>
+                  <td><?= htmlspecialchars($user['Email'] ?? '') ?></td>
+                  <td><?= htmlspecialchars($user['Asal'] ?? '') ?></td>
                   <td>
                     <a href="delete_user.php?id=<?= $user['id'] ?>"> Delete</a> 
                     <a href="index.php?halaman=edit_user_form.php&id=<?php echo $user['id']; ?>">Edit</a>
