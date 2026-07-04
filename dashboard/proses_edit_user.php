@@ -1,0 +1,20 @@
+<?php
+
+require_once "../database.php";
+require_once "../users.php";
+
+$id = $_POST["id"];
+$username = $_POST["username"];
+$email = $_POST["email"];
+$asal = $_POST["asal"];
+$password = $_POST["password"];
+
+$database = new Database();
+$conn = $database->connect();
+
+$user = new Users($conn);
+$user->update($id, $username, $email, $asal, $password);
+
+header("Location: index.php");
+exit();
+?>
